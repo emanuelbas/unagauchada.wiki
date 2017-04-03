@@ -1,8 +1,8 @@
 # Entrega 1
 
-[Entrevista](https://drive.google.com/open?id=0BwoXxIFDB-gzZ0JRWW8yZjhGS00)
+[Entrevista](https://docs.google.com/document/d/1FkY3tyKT87HPtOqOWfSQCxEsWP2QWqQOv7sRHY5c-JQ/view)
 
-[Cuestionario](https://drive.google.com/open?id=0BwoXxIFDB-gzS1N2UVQycTN5T2M)
+[Cuestionario](https://drive.google.com/file/d/0BwoXxIFDB-gzS1N2UVQycTN5T2M/view)
 
-[ISII - Std (830)](https://drive.google.com/open?id=0BwoXxIFDB-gzcVFHX3RPUWpzSTg)
+[ISII - Std (830)](https://docs.google.com/document/d/1fELnAfOsNn8x3Un6Sq_17phe5P8_FJSlpWawef4jvrc/edit?usp=sharing)
 
