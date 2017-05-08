@@ -1,4 +1,4 @@
 # Entrega 3
 
-* PGP
-* Planificación de riesgos
+Plan de Gestión del Proyecto
+Anexo de Administración de Tratamiento de Riesgos
